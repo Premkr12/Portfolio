@@ -5,22 +5,17 @@ import CountUp from "./CountUp/CountUp"
 const PreLoader = () => {
   const [loading, setLoading] = useState(true)
   const [countDone, setCountDone] = useState(false)
-  const [fadeText, setFadeText] = useState(false)
   const [fadeScreen, setFadeScreen] = useState(false)
 
   useEffect(() => {
     if (countDone) {
-      // Fade teks
-      const fadeTextTimer = setTimeout(() => setFadeText(true), 3000)
-
       // Fade seluruh screen
-      const fadeScreenTimer = setTimeout(() => setFadeScreen(true), 2000)
+      const fadeScreenTimer = setTimeout(() => setFadeScreen(true), 300)
 
       // Unmount preloader setelah animasi fade selesai
-      const hideTimer = setTimeout(() => setLoading(false), 3000)
+      const hideTimer = setTimeout(() => setLoading(false), 800)
 
       return () => {
-        clearTimeout(fadeTextTimer)
         clearTimeout(fadeScreenTimer)
         clearTimeout(hideTimer)
       }
