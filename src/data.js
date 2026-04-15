@@ -15,10 +15,6 @@ import Tools6 from "/assets/tools/js.png";
 import Tools7 from "/assets/tools/nodejs.png";
 import Tools8 from "/assets/tools/github.png";
 import Tools9 from "/assets/tools/python.png";
-import Tools10 from "/assets/tools/c++.png";
-import Tools11 from "/assets/tools/c.png";
-import Tools12 from "/assets/tools/html.png";
-import Tools13 from "/assets/tools/css.png";
 import Tools14 from "/assets/tools/mysql.png";
 import Tools15 from "/assets/tools/aws.png";
 import Tools16 from "/assets/tools/mongodb.png";
@@ -88,34 +84,6 @@ export const listTools = [
     nama: "Python",
     ket: "Language",
     dad: "900",
-  },
-  {
-    id: 10,
-    gambar: Tools10,
-    nama: "C++",
-    ket: "Language",
-    dad: "1000",
-  },
-  {
-    id: 11,
-    gambar: Tools11,
-    nama: "C",
-    ket: "Language",
-    dad: "1100",
-  },
-  {
-    id: 12,
-    gambar: Tools12,
-    nama: "HTML",
-    ket: "Language",
-    dad: "1200",
-  },
-  {
-    id: 13,
-    gambar: Tools13,
-    nama: "CSS",
-    ket: "Language",
-    dad: "1300",
   },
   {
     id: 14,
